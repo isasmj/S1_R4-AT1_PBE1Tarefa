@@ -7,7 +7,7 @@ app.get('/soma/:num1/:num2', (req, res) => {
     try {
         const { num1, num2 } = req.params;
         const resultado = Number(num1) + Number(num2);
-        res.send(`A soma dos dois números resulta em: ${ resultado }`);
+        res.send(`A soma dos dois números resulta em: ${resultado}`);
     } catch (error) {
         res.send("Insira dois numeros de forma correta");
     }
@@ -17,7 +17,7 @@ app.get('/subtracao/:num1/:num2', (req, res) => {
     try {
         const { num1, num2 } = req.params;
         const resultado = Number(num1) - Number(num2);
-        res.send(`A subtração dos dois números resulta em: ${ resultado }`);
+        res.send(`A subtração dos dois números resulta em: ${resultado}`);
     } catch (error) {
         res.send("Insira dois numeros de forma correta");
     }
@@ -27,7 +27,7 @@ app.get('/multiplicacao/:num1/:num2', (req, res) => {
     try {
         const { num1, num2 } = req.params;
         const resultado = Number(num1) * Number(num2);
-        res.send(`A multiplicação dos dois números resulta em: ${ resultado }`);
+        res.send(`A multiplicação dos dois números resulta em: ${resultado}`);
     } catch (error) {
         res.send("Insira dois numeros de forma correta");
     }
@@ -36,8 +36,8 @@ app.get('/multiplicacao/:num1/:num2', (req, res) => {
 app.get('/divisao/:num1/:num2', (req, res) => {
     try {
         const { num1, num2 } = req.params;
-        const resultado = Number(num1) /Number(num2);
-        res.send(`A divisão dos dois números resulta em: ${ resultado }`);
+        const resultado = Number(num1) / Number(num2);
+        res.send(`A divisão dos dois números resulta em: ${resultado}`);
     } catch (error) {
         res.send("Insira dois numeros de forma correta");
     }
@@ -47,6 +47,6 @@ app.use((req, res) => {
 });
 
 app.listen(PORT, () => {
-    console.log(`servidor executando em localhost na porta: ${ PORT }`);
+    console.log(`servidor executando em localhost na porta: ${PORT}`);
 });
 
