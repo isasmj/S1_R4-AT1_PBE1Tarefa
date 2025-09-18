@@ -14,7 +14,7 @@ app.get('/calculadora', (req, res) => {
         }
 
         let resultado;
-       
+
 
         if (operacao === "soma") {
             resultado = n1 + n2;
@@ -36,7 +36,7 @@ app.get('/calculadora', (req, res) => {
         res.send("Insira dois numeros de forma correta");
     }
 });
-    
+
 app.use((req, res) => {
     res.status(404).send("Página não encontrada!")
 });

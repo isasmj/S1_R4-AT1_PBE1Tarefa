@@ -35,7 +35,7 @@ app.get('/operacao/:tipo', (req, res) => {
                 return res.status(400).send("Erro: Tipo de operação inválido. ");
         }
 
-        res.send(`Resultado da ${ tipo }: ${ resultado }`);
+        res.send(`Resultado da ${tipo}: ${resultado}`);
     } catch (error) {
         res.status(500).send("Erro: Falha no servidor.");
     }
