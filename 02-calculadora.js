@@ -14,28 +14,24 @@ app.get('/calculadora', (req, res) => {
         }
 
         let resultado;
-        let operacaoName;
+       
 
         if (operacao === "soma") {
             resultado = n1 + n2;
-            operacaoName = "soma";
         } else if (operacao === "subtracao") {
             resultado = n1 - n2;
-            operacaoName = "subtração";
         } else if (operacao === "multiplicacao") {
             resultado = n1 * n2;
-            operacaoName = "multiplicação";
         } else if (operacao === "divisao") {
             if (n2 === 0) {
                 return res.status(400).send("Erro: Não é possível dividir por zero.");
             }
             resultado = n1 / n2;
-            operacaoName = 'divisão';
         } else {
             return res.status(400).send("Erro: Operação inválida. Use soma, subtracao, multiplicacao ou divisao.");
         }
 
-        res.send(`Resultado da ${operacaoName} é igual a ${resultado}`)
+        res.send(`Resultado da ${operacao} é igual a ${resultado}`)
     } catch (error) {
         res.send("Insira dois numeros de forma correta");
     }
